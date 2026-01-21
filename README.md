@@ -25,7 +25,7 @@ An interactive **Streamlit-based data analysis dashboard** built using **120+ ye
 
 ---
 
-## 📂 Dataset Used
+##  Dataset Used
 
 * `athlete_events.csv` – Olympic athlete event data
 * `noc_regions.csv` – Country/NOC mapping
@@ -50,7 +50,7 @@ olympics-data-analysis-web-app/
 
 ---
 
-## ⚙️ Installation & Setup
+##  Installation & Setup
 
 ### 1️Clone the repository
 
@@ -99,7 +99,8 @@ streamlit run app.py
 
 ---
 
-## 📌 Resume Description (You can copy this)
+## 
+Resume Description (You can copy this)
 
 **Olympics Data Analysis Dashboard**
 Built an interactive Streamlit web application to analyze 120+ years of Olympic data. Implemented medal tallies, country-wise and athlete-wise analysis using Pandas, Plotly, and Seaborn. Focused on clean data preprocessing, visualization, and user-friendly UI.
@@ -120,4 +121,4 @@ GitHub: [https://github.com/Akanksha-124](https://github.com/Akanksha-124)
 
 ---
 
-⭐ If you like this project, give it a star!
+
