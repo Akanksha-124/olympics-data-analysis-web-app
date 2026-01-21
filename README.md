@@ -52,14 +52,14 @@ olympics-data-analysis-web-app/
 
 ##  Installation & Setup
 
-### 1️Clone the repository
+### Clone the repository
 
 ```bash
 git clone https://github.com/your-username/olympics-data-analysis.git
 cd olympics-data-analysis
 ```
 
-### 2️ Create virtual environment (recommended)
+###  Create virtual environment (recommended)
 
 ```bash
 python -m venv venv
@@ -67,13 +67,13 @@ source venv/bin/activate   # macOS/Linux
 venv\Scripts\activate      # Windows
 ```
 
-### 3️ Install dependencies
+###  Install dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### 4️ Run the Streamlit app
+###  Run the Streamlit app
 
 ```bash
 streamlit run app.py
