@@ -91,10 +91,9 @@ streamlit run app.py
 * Writing **clean, modular Python code**
 * Debugging and dependency management
 
----
 
 ## 
-Resume Description (You can copy this)
+Resume Description
 
 **Olympics Data Analysis Dashboard**
 Built an interactive Streamlit web application to analyze 120+ years of Olympic data. Implemented medal tallies, country-wise and athlete-wise analysis using Pandas, Plotly, and Seaborn. Focused on clean data preprocessing, visualization, and user-friendly UI.
