@@ -39,12 +39,13 @@ Dataset source: *Historical Olympics Dataset (Kaggle)*
 ```
 olympics-data-analysis-web-app/
 │
-├── app                # Main Streamlit application
-    ├── app.py
-    ├── helper.py             # Data analysis helper functions
-    ├── preprocessor.py       # Data cleaning & preprocessing
-├── athlete_events.csv    # Olympics dataset
-├── noc_regions.csv       # Region mapping
+├── app                       # Main Streamlit application
+├   ├── app.py
+├   ├── helper.py             # Data analysis helper functions
+├   ├── preprocessor.py       # Data cleaning & preprocessing
+├── data                      # Olympics dataset
+├   ├──athlete_events.csv
+├   ├── noc_regions.csv       # Region mapping
 ├── requirements.txt      # Dependencies
 └── README.md             # Project documentation
 ```
