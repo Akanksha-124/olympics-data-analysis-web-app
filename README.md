@@ -83,14 +83,6 @@ streamlit run app.py
 
 ---
 
-##  App Preview
-
-> Medal Tally | Country-wise Analysis | Athlete Statistics | Interactive Charts
-
-*(You can add screenshots here later)*
-
----
-
 ##  Key Learnings
 
 * Handling **large real-world datasets**
